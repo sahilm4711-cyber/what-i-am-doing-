@@ -33,4 +33,5 @@ Daily study schedule and notes. One day, one tick.
 
 - [Maths Syllabus](maths-syllabus.md)
 - [Python Plan](python-plan.md)
+- [AI Cybersecurity Red Teamer Roadmap](ai-cybersecurity-red-team-roadmap.md)
 - [Communication Book](communication-book.md)
