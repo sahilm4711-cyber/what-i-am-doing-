@@ -28,6 +28,7 @@ Daily study schedule and notes. One day, one tick.
 ## Daily Notes
 
 - [Day 001 — 2026-12-15](logs/day-001-2026-12-15.md)
+- [Day 002 — 2026-12-16](logs/day-002-2026-12-16.md)
 
 ## Serial Wise
 
