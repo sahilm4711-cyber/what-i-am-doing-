@@ -5,20 +5,22 @@ Previous book removed. This book only.
 Daily 1 chapter, in understandable mode, with notes in GitHub.
 Each chapter is written in full, in simple English, in my own words, so it can be read aloud daily for pronunciation practice. Not only key points.
 
-| Day | Chapter | Tick |
+✅ means chapter completed, reading plus practice. No ✅ for pending or partial work.
+
+| Day | Chapter | Status |
 |---|---|---|
-| 1 | Chapter 1: Calm — Tame the Anxiety Beast | [ ] |
-| 2 | Chapter 2: Unlock — Maximize Mediocrity | [ ] |
-| 3 | Chapter 3: Redefine — Mind Your Mindset | [ ] |
-| 4 | Chapter 4: Listen — Don't Just Do Something... Stand There! | [ ] |
-| 5 | Chapter 5: Structure — Structure Your Spontaneity | [ ] |
-| 6 | Chapter 6: Focus — The F-Word of Spontaneous Speaking | [ ] |
-| 7 | Chapter 7: Application #1 — Going Big on Small Talk | [ ] |
-| 8 | Chapter 8: Application #2 — Toasts That Tantalize | [ ] |
-| 9 | Chapter 9: Application #3 — Make That (Im)perfect Pitch | [ ] |
-| 10 | Chapter 10: Application #4 — Rocking the Q&A | [ ] |
-| 11 | Chapter 11: Application #5 — Feedback That Doesn't Flop | [ ] |
-| 12 | Chapter 12: Application #6 — The Secrets to Saying We're Sorry | [ ] |
+| 1 | Chapter 1: Calm — Tame the Anxiety Beast | Read only, practice pending |
+| 2 | Chapter 2: Unlock — Maximize Mediocrity | Pending |
+| 3 | Chapter 3: Redefine — Mind Your Mindset | Pending |
+| 4 | Chapter 4: Listen — Don't Just Do Something... Stand There! | Pending |
+| 5 | Chapter 5: Structure — Structure Your Spontaneity | Pending |
+| 6 | Chapter 6: Focus — The F-Word of Spontaneous Speaking | Pending |
+| 7 | Chapter 7: Application #1 — Going Big on Small Talk | Pending |
+| 8 | Chapter 8: Application #2 — Toasts That Tantalize | Pending |
+| 9 | Chapter 9: Application #3 — Make That (Im)perfect Pitch | Pending |
+| 10 | Chapter 10: Application #4 — Rocking the Q&A | Pending |
+| 11 | Chapter 11: Application #5 — Feedback That Doesn't Flop | Pending |
+| 12 | Chapter 12: Application #6 — The Secrets to Saying We're Sorry | Pending |
 
 ---
 
