@@ -14,7 +14,7 @@ Daily study schedule and notes. One day, one tick.
 |---|---|---|---|---|---|
 | 1 | 2026-12-15 | Number System, Polynomials, Quadratic Equations | PYCS series on mobile — theory only | Chapter 1: Calm — Tame the Anxiety Beast | [ ] |
 | 2 | 2026-12-16 | AP / GP / HP, Arithmetic, Mensuration, Basic Trigonometry | PYCS series on mobile — theory only | Chapter 2: Unlock — Maximize Mediocrity | [ ] |
-| 3 | 2026-12-17 | Set Theory & Functions | PYCS series on mobile — complete | Chapter 3: Redefine — Mind Your Mindset | [ ] |
+| 3 | 2026-12-17 | ✅ Topic 1: Number System — Parts 1-5 | PYCS series on mobile — pending, not reported | Chapter 1 practice + Chapter 2 reading — pending | [ ] |
 | 4 | 2026-12-18 | Algebra — Indices, Logarithms | Wait for laptop — practical pending | Chapter 4: Listen | [ ] |
 | 5 | 2026-12-19 | Binomial Theorem | Wait for laptop — practical pending | Chapter 5: Structure | [ ] |
 | 6 | 2026-12-20 | Permutations & Combinations | Wait for laptop — practical pending | Chapter 6: Focus | [ ] |
@@ -29,6 +29,7 @@ Daily study schedule and notes. One day, one tick.
 
 - [Day 001 — 2026-12-15](logs/day-001-2026-12-15.md)
 - [Day 002 — 2026-12-16](logs/day-002-2026-12-16.md)
+- [Day 003 — 2026-12-17](logs/day-003-2026-12-17.md)
 
 ## Serial Wise
 

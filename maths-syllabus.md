@@ -2,7 +2,7 @@
 
 | No. | Maths Topic | Tick |
 |---|---|---|
-| 1 | Number System | [ ] |
+| 1 | Number System | ✅ |
 | 2 | Polynomials | [ ] |
 | 3 | Factorisation | [ ] |
 | 4 | Quadratic Equations | [ ] |
