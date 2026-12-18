@@ -25,6 +25,47 @@ Daily study schedule and notes. One day, one tick.
 | 11 | 2026-12-25 | Correlation / Regression, Curve Fitting | CodeWithHarry Python — practical implementation | Chapter 11: Feedback | [ ] |
 | 12 | 2026-12-26 | Trigonometry | CodeWithHarry Python — practical implementation | Chapter 12: Saying We're Sorry | [ ] |
 
+## No-Gap Daily Schedule — New Start
+
+Task rule: **No gap.** Study every day. No missed day.
+The old streak is broken, so **Day 1 is today, 2026-12-18**. New start from today.
+Old logs stay as history. This table is the new daily streak.
+✅ only after completing the task. No ✅ for pending or partial work.
+
+| Streak Day | Date | Maths | Cybersecurity — Python | Communication Book | Day Complete |
+|---|---|---|---|---|---|
+| 1 | 2026-12-18 | Pending | Pending | Pending | Pending |
+| 2 | 2026-12-19 | Pending | Pending | Pending | Pending |
+| 3 | 2026-12-20 | Pending | Pending | Pending | Pending |
+| 4 | 2026-12-21 | Pending | Pending | Pending | Pending |
+| 5 | 2026-12-22 | Pending | Pending | Pending | Pending |
+| 6 | 2026-12-23 | Pending | Pending | Pending | Pending |
+| 7 | 2026-12-24 | Pending | Pending | Pending | Pending |
+| 8 | 2026-12-25 | Pending | Pending | Pending | Pending |
+| 9 | 2026-12-26 | Pending | Pending | Pending | Pending |
+| 10 | 2026-12-27 | Pending | Pending | Pending | Pending |
+| 11 | 2026-12-28 | Pending | Pending | Pending | Pending |
+| 12 | 2026-12-29 | Pending | Pending | Pending | Pending |
+| 13 | 2026-12-30 | Pending | Pending | Pending | Pending |
+| 14 | 2026-12-31 | Pending | Pending | Pending | Pending |
+| 15 | 2027-01-01 | Pending | Pending | Pending | Pending |
+| 16 | 2027-01-02 | Pending | Pending | Pending | Pending |
+| 17 | 2027-01-03 | Pending | Pending | Pending | Pending |
+| 18 | 2027-01-04 | Pending | Pending | Pending | Pending |
+| 19 | 2027-01-05 | Pending | Pending | Pending | Pending |
+| 20 | 2027-01-06 | Pending | Pending | Pending | Pending |
+| 21 | 2027-01-07 | Pending | Pending | Pending | Pending |
+| 22 | 2027-01-08 | Pending | Pending | Pending | Pending |
+| 23 | 2027-01-09 | Pending | Pending | Pending | Pending |
+| 24 | 2027-01-10 | Pending | Pending | Pending | Pending |
+| 25 | 2027-01-11 | Pending | Pending | Pending | Pending |
+| 26 | 2027-01-12 | Pending | Pending | Pending | Pending |
+| 27 | 2027-01-13 | Pending | Pending | Pending | Pending |
+| 28 | 2027-01-14 | Pending | Pending | Pending | Pending |
+| 29 | 2027-01-15 | Pending | Pending | Pending | Pending |
+| 30 | 2027-01-16 | Pending | Pending | Pending | Pending |
+
+
 ## Daily Notes
 
 - [Day 001 — 2026-12-15](logs/day-001-2026-12-15.md)
