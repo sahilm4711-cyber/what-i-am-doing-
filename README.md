@@ -34,7 +34,7 @@ Old logs stay as history. This table is the new daily streak.
 
 | Streak Day | Date | Maths | Cybersecurity — Python | Communication Book | Day Complete |
 |---|---|---|---|---|---|
-| 1 | 2026-12-18 | Pending | Pending | Pending | Pending |
+| 1 | 2026-12-18 | ✅ Topic 2 Polynomials Parts 1-3 | Pending | Pending | Pending |
 | 2 | 2026-12-19 | Pending | Pending | Pending | Pending |
 | 3 | 2026-12-20 | Pending | Pending | Pending | Pending |
 | 4 | 2026-12-21 | Pending | Pending | Pending | Pending |
@@ -71,6 +71,7 @@ Old logs stay as history. This table is the new daily streak.
 - [Day 001 — 2026-12-15](logs/day-001-2026-12-15.md)
 - [Day 002 — 2026-12-16](logs/day-002-2026-12-16.md)
 - [Day 003 — 2026-12-17](logs/day-003-2026-12-17.md)
+- [Day 004 — 2026-12-18](logs/day-004-2026-12-18.md)
 
 ## Serial Wise
 
