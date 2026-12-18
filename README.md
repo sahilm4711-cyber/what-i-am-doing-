@@ -34,7 +34,7 @@ Old logs stay as history. This table is the new daily streak.
 
 | Streak Day | Date | Maths | Cybersecurity — Python | Communication Book | Day Complete |
 |---|---|---|---|---|---|
-| 1 | 2026-12-18 | ✅ Topic 2 Polynomials Parts 1-3 | Pending | Pending | Pending |
+| 1 | 2026-12-18 | ✅ Topic 2 Polynomials Parts 1-3 | ✅ PYCS up to episode 23 | ✅ Think Faster reading completed | ✅ |
 | 2 | 2026-12-19 | Pending | Pending | Pending | Pending |
 | 3 | 2026-12-20 | Pending | Pending | Pending | Pending |
 | 4 | 2026-12-21 | Pending | Pending | Pending | Pending |
@@ -65,6 +65,44 @@ Old logs stay as history. This table is the new daily streak.
 | 29 | 2027-01-15 | Pending | Pending | Pending | Pending |
 | 30 | 2027-01-16 | Pending | Pending | Pending | Pending |
 
+
+## NoFap Streak
+
+Old streak broke on 2026-12-17. **Day 1 is 2026-12-18.** New streak, no gap.
+✅ only after completing the day.
+
+| Streak Day | Date | NoFap |
+|---|---|---|
+| 1 | 2026-12-18 | ✅ |
+| 2 | 2026-12-19 | Pending |
+| 3 | 2026-12-20 | Pending |
+| 4 | 2026-12-21 | Pending |
+| 5 | 2026-12-22 | Pending |
+| 6 | 2026-12-23 | Pending |
+| 7 | 2026-12-24 | Pending |
+| 8 | 2026-12-25 | Pending |
+| 9 | 2026-12-26 | Pending |
+| 10 | 2026-12-27 | Pending |
+| 11 | 2026-12-28 | Pending |
+| 12 | 2026-12-29 | Pending |
+| 13 | 2026-12-30 | Pending |
+| 14 | 2026-12-31 | Pending |
+| 15 | 2027-01-01 | Pending |
+| 16 | 2027-01-02 | Pending |
+| 17 | 2027-01-03 | Pending |
+| 18 | 2027-01-04 | Pending |
+| 19 | 2027-01-05 | Pending |
+| 20 | 2027-01-06 | Pending |
+| 21 | 2027-01-07 | Pending |
+| 22 | 2027-01-08 | Pending |
+| 23 | 2027-01-09 | Pending |
+| 24 | 2027-01-10 | Pending |
+| 25 | 2027-01-11 | Pending |
+| 26 | 2027-01-12 | Pending |
+| 27 | 2027-01-13 | Pending |
+| 28 | 2027-01-14 | Pending |
+| 29 | 2027-01-15 | Pending |
+| 30 | 2027-01-16 | Pending |
 
 ## Daily Notes
 

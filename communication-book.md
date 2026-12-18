@@ -10,7 +10,7 @@ Each chapter is written in full, in simple English, in my own words, so it can b
 | Day | Chapter | Status |
 |---|---|---|
 | 1 | Chapter 1: Calm — Tame the Anxiety Beast | Read only, practice pending |
-| 2 | Chapter 2: Unlock — Maximize Mediocrity | Pending |
+| 2 | Chapter 2: Unlock — Maximize Mediocrity | ✅ |
 | 3 | Chapter 3: Redefine — Mind Your Mindset | Pending |
 | 4 | Chapter 4: Listen — Don't Just Do Something... Stand There! | Pending |
 | 5 | Chapter 5: Structure — Structure Your Spontaneity | Pending |
