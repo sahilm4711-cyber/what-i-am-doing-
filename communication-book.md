@@ -294,3 +294,113 @@ Now read these sentences loudly:
 
 Do not wait for perfect. Good enough is great.
 Mistake means missed take. Speak like a conversation. Judge less, practice more.
+
+---
+
+## Chapter 3 — Redefine: Mind Your Mindset
+
+### Read Aloud First
+
+Read this part loudly, slowly, one line at a time. Do not rush. Open your mouth fully. Finish every word.
+
+> I am not giving a test. I am having a conversation.
+> My job is to help my listener understand.
+> A question is a gift. It gives me a chance to connect.
+> I will listen first. Then I will answer simply.
+> I do not need to be perfect. I need to be clear and kind.
+
+Read it 3 times. First time slow. Second time normal. Third time with confidence, like you are speaking to a real person.
+
+### What This Chapter Is Really About
+
+This chapter changes your mindset. Mindset means the way you think about speaking.
+
+Many people think speaking is a performance. They think: "Everyone is judging me. I must not make a mistake. I must sound smart." This thinking creates fear.
+
+The author says: redefine the situation. Redefine means give it a new meaning. Speaking is not a performance. Speaking is a conversation. Your job is not to impress people. Your job is to help people understand.
+
+When the meaning changes, fear becomes small, and speaking becomes easy.
+
+### Old Mindset, New Mindset
+
+Old mindset: "I am being tested."
+New mindset: "I am having a conversation."
+
+Old mindset: "I must be perfect."
+New mindset: "I must be clear. Good enough is great."
+
+Old mindset: "A question is a threat."
+New mindset: "A question is a gift. Someone wants to know more."
+
+Old mindset: "I must talk more to look smart."
+New mindset: "I must listen more to understand."
+
+Write this in your notebook. Read it before speaking practice every day.
+
+### Method 1 — Conversation, Not Performance
+
+In a performance, only you speak, and everyone watches. In a conversation, two people speak and listen.
+
+When you must speak suddenly, imagine one friendly person in front of you. Speak to that one person. Use simple words. Ask a question back if you can.
+
+This removes the stage from your mind. No stage, no fear.
+
+### Method 2 — Help the Listener
+
+Do not ask: "How do I look?"
+Ask: "What does my listener need?"
+
+When your focus moves from yourself to your listener, self-judgment becomes weak. You start thinking about clear meaning, not about your image.
+
+Example: someone asks about your study. Do not try to sound big. Help them understand: "I am preparing for MCA CET. Maths is my first subject. I study two hours daily." Simple. Clear. Helpful.
+
+### Method 3 — Listen First
+
+Listening is half of speaking. When you listen fully, your answer becomes correct and calm.
+
+Do not prepare your answer while the other person is speaking. First listen. Then pause for one second. Then answer.
+
+A small pause is not weakness. A pause shows you are thinking. Good speakers pause.
+
+### Method 4 — Growth Mindset
+
+Fixed mindset says: "I am weak in English. I cannot speak."
+Growth mindset says: "I am learning English. Every day I speak a little better."
+
+Your brain grows with practice. Mistakes are information, not failure. Every mistake tells you what to practice next.
+
+### Full Practice for Today
+
+Do all of this today. Tick each line after finishing.
+
+- [ ] Read the Read Aloud passage loudly, 3 times
+- [ ] Write Old Mindset, New Mindset in your notebook
+- [ ] Speak for 1 minute on "My MCA CET preparation" — conversation style, help the listener
+- [ ] Record your voice on mobile
+- [ ] Listen one time, without judging yourself
+- [ ] Speak one more time, slower and clearer
+
+### Words for Pronunciation Practice
+
+Read each word loudly, slowly, 3 times each.
+
+- redefine — ree-di-FINE
+- mindset — MIND-set
+- conversation — kon-ver-SAY-shun
+- performance — per-FOR-muns
+- listener — LIS-ner
+- question — KWES-chun
+- understand — un-der-STAND
+- growth — grohth
+- practice — PRAK-tis
+- clear — kleer
+
+Now read these sentences loudly:
+- "Speaking is a conversation, not a performance."
+- "My job is to help my listener understand."
+- "A question is a gift, not a threat."
+
+### Revise Next Time
+
+Redefine the situation. Conversation, not performance.
+Help the listener. Listen first. Growth mindset: I am learning, every day better.
