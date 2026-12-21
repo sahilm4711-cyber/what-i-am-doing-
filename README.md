@@ -68,12 +68,12 @@ Old logs stay as history. This table is the new daily streak.
 
 ## NoFap Streak
 
-Streak broke on 2026-12-17 and again on 2026-12-19. **Day 1 is tomorrow, 2026-12-20.** New streak, no gap.
+Streak broke on 2026-12-17 and again on 2026-12-19. **Day 1 was 2026-12-20.** New streak, no gap.
 ✅ only after completing the day.
 
 | Streak Day | Date | NoFap |
 |---|---|---|
-| 1 | 2026-12-20 | Pending |
+| 1 | 2026-12-20 | ✅ |
 | 2 | 2026-12-21 | Pending |
 | 3 | 2026-12-22 | Pending |
 | 4 | 2026-12-23 | Pending |
