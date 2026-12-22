@@ -74,7 +74,7 @@ Streak broke on 2026-12-17 and again on 2026-12-19. **Day 1 was 2026-12-20.** Ne
 | Streak Day | Date | NoFap |
 |---|---|---|
 | 1 | 2026-12-20 | ✅ |
-| 2 | 2026-12-21 | Pending |
+| 2 | 2026-12-21 | ✅ |
 | 3 | 2026-12-22 | Pending |
 | 4 | 2026-12-23 | Pending |
 | 5 | 2026-12-24 | Pending |
