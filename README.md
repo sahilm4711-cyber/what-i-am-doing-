@@ -68,41 +68,41 @@ Old logs stay as history. This table is the new daily streak.
 
 ## NoFap Streak
 
-Streak broke on 2026-12-17 and again on 2026-12-19. **Day 1 was 2026-12-20.** New streak, no gap.
+Streak broke on 2026-12-23. **Day 1 is tomorrow, 2026-12-24.** New streak, no gap.
 ✅ only after completing the day.
 
 | Streak Day | Date | NoFap |
 |---|---|---|
-| 1 | 2026-12-20 | ✅ |
-| 2 | 2026-12-21 | ✅ |
-| 3 | 2026-12-22 | ✅ |
-| 4 | 2026-12-23 | Pending |
-| 5 | 2026-12-24 | Pending |
-| 6 | 2026-12-25 | Pending |
-| 7 | 2026-12-26 | Pending |
-| 8 | 2026-12-27 | Pending |
-| 9 | 2026-12-28 | Pending |
-| 10 | 2026-12-29 | Pending |
-| 11 | 2026-12-30 | Pending |
-| 12 | 2026-12-31 | Pending |
-| 13 | 2027-01-01 | Pending |
-| 14 | 2027-01-02 | Pending |
-| 15 | 2027-01-03 | Pending |
-| 16 | 2027-01-04 | Pending |
-| 17 | 2027-01-05 | Pending |
-| 18 | 2027-01-06 | Pending |
-| 19 | 2027-01-07 | Pending |
-| 20 | 2027-01-08 | Pending |
-| 21 | 2027-01-09 | Pending |
-| 22 | 2027-01-10 | Pending |
-| 23 | 2027-01-11 | Pending |
-| 24 | 2027-01-12 | Pending |
-| 25 | 2027-01-13 | Pending |
-| 26 | 2027-01-14 | Pending |
-| 27 | 2027-01-15 | Pending |
-| 28 | 2027-01-16 | Pending |
-| 29 | 2027-01-17 | Pending |
-| 30 | 2027-01-18 | Pending |
+| 1 | 2026-12-24 | Pending |
+| 2 | 2026-12-25 | Pending |
+| 3 | 2026-12-26 | Pending |
+| 4 | 2026-12-27 | Pending |
+| 5 | 2026-12-28 | Pending |
+| 6 | 2026-12-29 | Pending |
+| 7 | 2026-12-30 | Pending |
+| 8 | 2026-12-31 | Pending |
+| 9 | 2027-01-01 | Pending |
+| 10 | 2027-01-02 | Pending |
+| 11 | 2027-01-03 | Pending |
+| 12 | 2027-01-04 | Pending |
+| 13 | 2027-01-05 | Pending |
+| 14 | 2027-01-06 | Pending |
+| 15 | 2027-01-07 | Pending |
+| 16 | 2027-01-08 | Pending |
+| 17 | 2027-01-09 | Pending |
+| 18 | 2027-01-10 | Pending |
+| 19 | 2027-01-11 | Pending |
+| 20 | 2027-01-12 | Pending |
+| 21 | 2027-01-13 | Pending |
+| 22 | 2027-01-14 | Pending |
+| 23 | 2027-01-15 | Pending |
+| 24 | 2027-01-16 | Pending |
+| 25 | 2027-01-17 | Pending |
+| 26 | 2027-01-18 | Pending |
+| 27 | 2027-01-19 | Pending |
+| 28 | 2027-01-20 | Pending |
+| 29 | 2027-01-21 | Pending |
+| 30 | 2027-01-22 | Pending |
 
 ## Daily Notes
 
