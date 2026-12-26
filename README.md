@@ -74,7 +74,7 @@ Streak broke on 2026-12-23. **Day 1 is tomorrow, 2026-12-24.** New streak, no ga
 | Streak Day | Date | NoFap |
 |---|---|---|
 | 1 | 2026-12-24 | ✅ |
-| 2 | 2026-12-25 | Pending |
+| 2 | 2026-12-25 | ✅ |
 | 3 | 2026-12-26 | Pending |
 | 4 | 2026-12-27 | Pending |
 | 5 | 2026-12-28 | Pending |
